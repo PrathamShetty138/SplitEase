@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "com.example.splitease.app-debug-37:/menu_menu_main.xml.flat",
+        "source": "com.example.splitease.app-main-39:/menu/menu_main.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_share.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_activity_register.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_add.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_activity_add_expense.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/activity_add_expense.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_check_circle.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_receipt.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_receipt.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_activity_group_detail.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/activity_group_detail.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_entertainment.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_entertainment.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/menu_menu_group_detail.xml.flat",
+        "source": "com.example.splitease.app-main-39:/menu/menu_group_detail.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_group.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_group.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_activity_splash.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_dialog_settle_up.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/dialog_settle_up.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_activity_main.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_bg_pill.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/bg_pill.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_delete.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_item_expense.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_shopping.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_shopping.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_item_group.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/item_group.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_travel.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_travel.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_item_debt.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/item_debt.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_bg_circle_primary.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/bg_circle_primary.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_arrow_forward.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_arrow_forward.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_activity_create_group.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/activity_create_group.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_food.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_food.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_activity_login.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/drawable_ic_hotel.xml.flat",
+        "source": "com.example.splitease.app-main-39:/drawable/ic_hotel.xml"
+    },
+    {
+        "merged": "com.example.splitease.app-debug-37:/layout_item_member_checkbox.xml.flat",
+        "source": "com.example.splitease.app-main-39:/layout/item_member_checkbox.xml"
+    }
+]

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "530230702734",
+    "project_id": "splitease-e7fae",
+    "storage_bucket": "splitease-e7fae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530230702734:android:cd97dca30907dc4f240fdf",
+        "android_client_info": {
+          "package_name": "com.example.splitease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7xSfK4ZiOLEJyU-4J1I4cXPEB_CP8mxs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

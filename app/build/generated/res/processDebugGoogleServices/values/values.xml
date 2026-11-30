@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">530230702734</string>
+    <string name="google_api_key" translatable="false">AIzaSyB7xSfK4ZiOLEJyU-4J1I4cXPEB_CP8mxs</string>
+    <string name="google_app_id" translatable="false">1:530230702734:android:cd97dca30907dc4f240fdf</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyB7xSfK4ZiOLEJyU-4J1I4cXPEB_CP8mxs</string>
+    <string name="google_storage_bucket" translatable="false">splitease-e7fae.firebasestorage.app</string>
+    <string name="project_id" translatable="false">splitease-e7fae</string>
+</resources>

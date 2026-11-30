@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#00B074</color>
+    <color name="primary_dark">#00875A</color>
+    <color name="primary_light">#E6F7F1</color>
+    <color name="accent">#FF7A00</color>
+
+    <color name="debt_red">#E53935</color>
+    <color name="debt_red_light">#FFEBEE</color>
+    <color name="credit_green">#2E7D32</color>
+    <color name="credit_green_light">#E8F5E9</color>
+
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_stroke">#EAECEF</color>
+
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#71717A</color>
+    <color name="text_hint">#A1A1AA</color>
+    <color name="divider">#E4E4E7</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
